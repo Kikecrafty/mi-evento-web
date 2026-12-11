@@ -210,3 +210,34 @@ button:focus-visible,a:focus-visible{outline-color:#8f79ae}
 
 @media(max-width:640px){.flor-particula{opacity:.46}.mariposa-voladora{opacity:.72}.portada{background:radial-gradient(ellipse at 50% 38%,#fffefe 0%,#faf7fd 62%,#eee7f5 100%)}}
 @media(prefers-reduced-motion:reduce){.encanto-floral{display:none!important}}
+
+
+/* Más flores: detalles en el sobre, las secciones interiores y el cierre. */
+.entrada-contenido{gap:0}
+.entrada h1{margin:0 0 clamp(30px,6vh,52px);font-size:clamp(2.3rem,5.6vw,3.5rem)}
+.entrada-ramo,.portada .ramo,.ramo-confirmacion{opacity:.82;filter:hue-rotate(300deg) saturate(.78)}
+.entrada-ramo-izq{width:min(45vw,390px);left:-10%;bottom:-7%}
+.entrada-ramo-der{width:min(43vw,370px);right:-11%;top:-8%}
+.sobre{width:min(330px,76vw);margin:0 auto;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.sobre:focus-visible{outline:2px solid #927bab;outline-offset:9px;border-radius:5px}
+.sobre-carta{overflow:hidden}
+.sobre-ramito{position:absolute;z-index:0;top:5%;width:clamp(35px,13vw,54px);height:auto;opacity:.34;filter:hue-rotate(300deg) saturate(.68);pointer-events:none}
+.sobre-ramito-izq{left:1%;transform:rotate(-24deg)}
+.sobre-ramito-der{right:1%;transform:scaleX(-1) rotate(-24deg)}
+.sobre-carta span,.sobre-carta strong,.sobre-carta i{position:relative;z-index:1}
+.sobre-carta span{margin-top:9%}
+.mensaje::before,.detalles::before,.galeria::before,.confirmacion::before{display:block;z-index:0;inset:0;background-image:url('assets/fondo-floral.jpg');background-position:center;background-repeat:no-repeat;background-size:min(100%,900px) auto;opacity:.13;filter:hue-rotate(300deg) saturate(.74)}
+.seccion:not(.cierre)::after{content:"";position:absolute;z-index:1;inset:0;pointer-events:none;opacity:.2;background-image:url('assets/ramo.svg'),url('assets/ramo.svg');background-size:clamp(120px,25vw,210px) auto,clamp(120px,25vw,210px) auto;background-position:left -22px top 8px,right -24px bottom 6px;background-repeat:no-repeat;filter:hue-rotate(300deg) saturate(.75)}
+.portada .ramo{opacity:.84}
+.cierre{position:relative;overflow:hidden}
+.cierre::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.1;background:url('assets/fondo-floral.jpg') center/ min(100%,800px) auto no-repeat;filter:hue-rotate(300deg) saturate(.72)}
+.cierre>*{position:relative;z-index:1}
+.musica{right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));width:52px;height:52px;min-height:52px;padding:0;border-radius:50%;display:grid;place-items:center;font-size:1.55rem;line-height:1;transition:transform .2s ease,box-shadow .2s ease;background:#fffefe;color:#635276;border-color:#d3c7e1}
+.musica:hover{transform:translateY(-2px);box-shadow:0 7px 20px rgba(67,48,93,.2)}
+.musica span{margin:0}
+.musica[aria-pressed="true"] span{animation:nota-flota .8s ease-in-out infinite alternate}
+.flor-particula{opacity:.62}
+@keyframes nota-flota{from{transform:translateY(1px) rotate(-8deg)}to{transform:translateY(-2px) rotate(8deg)}}
+@media(max-width:640px){.seccion:not(.cierre)::after{opacity:.16;background-size:clamp(112px,31vw,170px) auto,clamp(112px,31vw,170px) auto}.flor-particula{opacity:.53}.portada .ramo{opacity:.82}}
+@media(max-height:680px){.entrada h1{margin-bottom:24px}.sobre{width:min(260px,64vw)}}
+@media(prefers-reduced-motion:reduce){.musica[aria-pressed="true"] span{animation:none}}

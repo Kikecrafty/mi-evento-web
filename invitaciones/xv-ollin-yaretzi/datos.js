@@ -24,7 +24,7 @@ const INVITACION = {
     { src: 'assets/foto-03.jpg', alt: 'Ollin acompañada en una fotografía.' }
   ],
   /* Opcional: agrega la ruta de un archivo de audio, por ejemplo 'assets/cancion.mp3'. */
-  musica: '',
+  musica: 'assets/arrullo-de-estrellas.mp3',
   /* Opcional: agrega detalles como { titulo: 'Vestimenta', texto: '...' }. */
   detallesAdicionales: []
 };

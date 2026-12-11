@@ -37,16 +37,66 @@
 
   const gate = $('#entrada');
   const main = $('#invitacion');
-  const abrir = $('#abrir');
   const sobre = $('#sobre');
-  if (gate && abrir) {
+  const musicButton = $('#musica-control');
+  const audio = $('#musica-audio');
+  const updateMusicButton = (playing) => {
+    if (!musicButton) return;
+    musicButton.setAttribute('aria-pressed', String(playing));
+    const label = playing ? 'Apagar música' : 'Activar música';
+    musicButton.setAttribute('aria-label', label);
+    musicButton.title = label;
+    musicButton.innerHTML = '<span aria-hidden="true">♫</span>';
+  };
+
+  if (d.musica && audio && musicButton) {
+    audio.src = d.musica;
+    audio.loop = true;
+    audio.preload = 'none';
+    audio.volume = 0.34;
+    updateMusicButton(false);
+    musicButton.hidden = true;
+    musicButton.addEventListener('click', async () => {
+      if (audio.paused) {
+        try { await audio.play(); updateMusicButton(true); }
+        catch (_) { updateMusicButton(false); }
+      } else {
+        audio.pause();
+        updateMusicButton(false);
+      }
+    });
+    audio.addEventListener('play', () => updateMusicButton(true));
+    audio.addEventListener('pause', () => updateMusicButton(false));
+    audio.addEventListener('error', () => updateMusicButton(false));
+  }
+
+  if (gate && main && sobre) {
     main.inert = true;
     document.body.classList.add('bloqueado');
-    abrir.addEventListener('click', () => {
-      if (abrir.disabled) return;
-      abrir.disabled = true;
+    let opening = false;
+    const openInvitation = () => {
+      if (opening) return;
+      opening = true;
+      sobre.setAttribute('aria-expanded', 'true');
+      sobre.setAttribute('aria-disabled', 'true');
       sobre.classList.add('abierto');
       gate.classList.add('saliendo');
+
+      // El audio.play() se solicita dentro del toque del sobre, para que iOS y Android permitan iniciarlo.
+      if (d.musica && audio && musicButton) {
+        musicButton.hidden = false;
+        try {
+          const attempt = audio.play();
+          if (attempt && typeof attempt.then === 'function') {
+            attempt.then(() => updateMusicButton(true)).catch(() => updateMusicButton(false));
+          } else {
+            updateMusicButton(true);
+          }
+        } catch (_) {
+          updateMusicButton(false);
+        }
+      }
+
       const delay = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 50 : 1450;
       window.setTimeout(() => {
         gate.hidden = true;
@@ -59,6 +109,13 @@
         main.focus({ preventScroll: true });
         activarEncantoFloral();
       }, delay);
+    };
+    sobre.addEventListener('click', openInvitation);
+    sobre.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        openInvitation();
+      }
     });
   }
 
@@ -105,22 +162,6 @@
   viewer.addEventListener('click', (event) => { if (event.target === viewer) closeViewer(); });
   if (!gallery.children.length) gallery.closest('section').hidden = true;
 
-  const musicButton = $('#musica-control');
-  const audio = $('#musica-audio');
-  if (d.musica) {
-    audio.src = d.musica;
-    musicButton.hidden = false;
-    musicButton.addEventListener('click', async () => {
-      if (audio.paused) {
-        try { await audio.play(); musicButton.innerHTML = '<span aria-hidden="true">♫</span> Pausar música'; musicButton.setAttribute('aria-pressed', 'true'); }
-        catch (_) { musicButton.innerHTML = '<span aria-hidden="true">♫</span> No se pudo reproducir'; }
-      } else {
-        audio.pause(); musicButton.innerHTML = '<span aria-hidden="true">♫</span> Activar música'; musicButton.setAttribute('aria-pressed', 'false');
-      }
-    });
-    audio.addEventListener('ended', () => { musicButton.innerHTML = '<span aria-hidden="true">♫</span> Activar música'; musicButton.setAttribute('aria-pressed', 'false'); });
-  }
-
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.documentElement.classList.add('movimiento-listo');
     const observer = new IntersectionObserver((entries, self) => entries.forEach((entry) => {
@@ -139,15 +180,15 @@
     const mariposa = '<svg viewBox="0 0 64 48" focusable="false"><g class="ala ala-izq"><path d="M30 22C24 8 11 3 7 8 1 16 11 22 24 24 14 24 9 29 13 35c5 6 14-1 18-11Z" fill="#c8b8dd" fill-opacity=".58" stroke="#856c9f" stroke-opacity=".78" stroke-width="1"/><path d="M28 21C23 14 16 10 9 10M26 23 13 18M26 25 14 28M27 27 18 34" fill="none" stroke="#fdfbff" stroke-opacity=".8" stroke-width=".7"/></g><g class="ala ala-der"><path d="M34 22C40 8 53 3 57 8c6 8-4 14-17 16 10 0 15 5 11 11-5 6-14-1-18-11Z" fill="#c8b8dd" fill-opacity=".58" stroke="#856c9f" stroke-opacity=".78" stroke-width="1"/><path d="M36 21c5-7 12-11 19-11M38 23l13-5M38 25l12 3M37 27l9 7" fill="none" stroke="#fdfbff" stroke-opacity=".8" stroke-width=".7"/></g><ellipse cx="32" cy="25" rx="1.45" ry="7.5" fill="#765e90"/><path d="M31 18c-1-3-3-5-5-5M33 18c1-3 3-5 5-5" fill="none" stroke="#765e90" stroke-width=".8" stroke-linecap="round"/></svg>';
 
     const mobile = window.matchMedia('(max-width: 640px)').matches;
-    const particleCount = mobile ? 9 : 15;
+    const particleCount = mobile ? 22 : 36;
     for (let i = 0; i < particleCount; i += 1) {
       const particle = document.createElement('span');
       particle.className = 'flor-particula';
       particle.style.setProperty('--x', (Math.random() * 100) + 'vw');
-      particle.style.setProperty('--size', (12 + Math.random() * 9) + 'px');
+      particle.style.setProperty('--size', (15 + Math.random() * 10) + 'px');
       particle.style.setProperty('--deriva-a', (Math.random() * 110 - 55) + 'px');
       particle.style.setProperty('--deriva-b', (Math.random() * 150 - 75) + 'px');
-      particle.style.setProperty('--duracion', (17 + Math.random() * 15) + 's');
+      particle.style.setProperty('--duracion', ((mobile ? 12 : 14) + Math.random() * 10) + 's');
       particle.style.setProperty('--demora', (-Math.random() * 24) + 's');
       particle.innerHTML = flor;
       layer.appendChild(particle);

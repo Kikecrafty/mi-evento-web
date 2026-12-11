@@ -26,14 +26,15 @@
     <img class="entrada-ramo entrada-ramo-izq" src="assets/ramo.svg" alt="" aria-hidden="true">
     <img class="entrada-ramo entrada-ramo-der" src="assets/ramo.svg" alt="" aria-hidden="true">
     <div class="entrada-contenido">
-      <div class="mini-corona" aria-hidden="true"><svg viewBox="0 0 80 55" fill="none"><path d="M11 40 7 13l18 15L40 7l15 21 18-15-4 27H11Zm1 5h56M7 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm33-5a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm33 5a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
-      <p class="etiqueta entrada-etiqueta">UN MOMENTO PARA RECORDAR</p>
       <h1 id="entrada-titulo">Tienes una invitación<br><em>muy especial</em></h1>
-      <p class="entrada-subtitulo">Con cariño, para ti</p>
-      <div class="sobre" id="sobre" aria-hidden="true">
+      <div class="sobre" id="sobre" role="button" tabindex="0" aria-label="Abrir la invitación de Ollin Yaretzi" aria-expanded="false">
         <div class="sobre-sombra"></div>
         <div class="sobre-fondo"></div>
-        <div class="sobre-carta"><span>Con mucho cariño</span><strong data-nombres>Ollin Yaretzi</strong><i>Mis XV años</i></div>
+        <div class="sobre-carta">
+          <img class="sobre-ramito sobre-ramito-izq" src="assets/ramo.svg" alt="" aria-hidden="true">
+          <img class="sobre-ramito sobre-ramito-der" src="assets/ramo.svg" alt="" aria-hidden="true">
+          <span>Con mucho cariño</span><strong data-nombres>Ollin Yaretzi</strong><i>Mis XV años</i>
+        </div>
         <div class="sobre-tapa"></div>
         <div class="sobre-lado sobre-lado-izq"></div>
         <div class="sobre-lado sobre-lado-der"></div>
@@ -41,8 +42,6 @@
         <div class="sello"><span>XV</span></div>
         <div class="sobre-nombre" data-nombres>Ollin Yaretzi</div>
       </div>
-      <button class="boton boton-principal abrir" type="button" id="abrir">Abrir invitación <span aria-hidden="true">✧</span></button>
-      <p class="entrada-pie">UN DÍA MUY ESPECIAL NOS ESPERA</p>
     </div>
     <div class="destellos" aria-hidden="true"><i>✦</i><i>✧</i><i>✦</i><i>✧</i><i>✦</i><i>✧</i></div>
     <div class="petalos" aria-hidden="true"><i style="--x:12%;--desvio:35px;--demora:0s"></i><i style="--x:22%;--desvio:-27px;--demora:.12s"></i><i style="--x:33%;--desvio:27px;--demora:.04s"></i><i style="--x:43%;--desvio:-20px;--demora:.15s"></i><i style="--x:52%;--desvio:35px;--demora:.08s"></i><i style="--x:62%;--desvio:-30px;--demora:.18s"></i><i style="--x:74%;--desvio:18px;--demora:.05s"></i><i style="--x:85%;--desvio:-32px;--demora:.13s"></i><i style="--x:92%;--desvio:25px;--demora:.1s"></i></div>
@@ -145,8 +144,8 @@
       <div class="cierre-adorno" aria-hidden="true">✧</div>
     </footer>
   </main>
-  <button class="musica" id="musica-control" type="button" hidden aria-pressed="false"><span aria-hidden="true">♫</span> Activar música</button>
-  <audio id="musica-audio" preload="none"></audio>
+  <button class="musica" id="musica-control" type="button" hidden aria-pressed="false" aria-label="Activar música" title="Activar música"><span aria-hidden="true">♫</span></button>
+  <audio id="musica-audio" preload="none" loop></audio>
   <dialog class="visor" id="visor" aria-label="Fotografía ampliada"><button class="visor-cerrar" id="visor-cerrar" type="button" aria-label="Cerrar fotografía">×</button><img id="visor-imagen" alt=""></dialog>
   <noscript><style>.entrada{display:none!important}.revelar{opacity:1!important;transform:none!important}</style><p class="sin-js">Activa JavaScript para ver la cuenta regresiva y la galería.</p></noscript>
 </body>
