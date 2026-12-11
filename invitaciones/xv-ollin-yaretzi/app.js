@@ -154,11 +154,13 @@
     const butterflyCount = mobile ? 2 : 3;
     for (let i = 0; i < butterflyCount; i += 1) {
       const butterfly = document.createElement('span');
-      butterfly.className = 'mariposa-voladora ' + (i % 2 === 0 ? 'lado-izquierdo' : 'lado-derecho');
+      const flightDuration = mobile ? 1.15 + Math.random() * 0.45 : 1.85 + Math.random() * 0.45;
+      butterfly.className = 'mariposa-voladora';
       butterfly.style.setProperty('--altura', (12 + Math.random() * 76) + 'vh');
       butterfly.style.setProperty('--tamano', (mobile ? 34 + Math.random() * 14 : 48 + Math.random() * 22) + 'px');
-      butterfly.style.setProperty('--margen-x', (mobile ? 4 + Math.random() * 7 : 3 + Math.random() * 8) + 'vw');
-      butterfly.style.setProperty('--fase-aleteo', (-Math.random() * 0.28) + 's');
+      butterfly.style.setProperty('--duracion-vuelo', flightDuration.toFixed(2) + 's');
+      butterfly.style.setProperty('--fase-vuelo', (-Math.random() * flightDuration).toFixed(2) + 's');
+      butterfly.style.setProperty('--fase-aleteo', (-Math.random() * 0.14).toFixed(2) + 's');
       butterfly.innerHTML = mariposa;
       layer.appendChild(butterfly);
     }
