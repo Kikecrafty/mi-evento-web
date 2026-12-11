@@ -244,3 +244,30 @@ button:focus-visible,a:focus-visible{outline-color:#8f79ae}
 
 /* Las flores decorativas quedan detrás de los textos para mantenerlos legibles. */
 .portada-contenido,.seccion-interior,.cierre>*{position:relative;z-index:10}
+
+/* Ramas con flores más visibles que enmarcan las orillas de cada sección. */
+.seccion:not(.cierre)::after{
+  opacity:.31;
+  background-image:url('assets/ramo.svg'),url('assets/ramo.svg'),url('assets/ramo.svg'),url('assets/ramo.svg'),url('assets/ramo.svg'),url('assets/ramo.svg');
+  background-size:clamp(140px,22vw,220px) auto,clamp(140px,22vw,220px) auto,clamp(140px,22vw,220px) auto,clamp(140px,22vw,220px) auto,clamp(140px,22vw,220px) auto,clamp(140px,22vw,220px) auto;
+  background-position:left -50px top -14px,left -50px center,left -50px bottom -14px,right -50px top -14px,right -50px center,right -50px bottom -14px;
+  background-repeat:no-repeat;
+}
+.portada-ramo-izq{width:min(44vw,360px);left:-11%;top:6%}
+.portada-ramo-der{width:min(42vw,340px);right:-11%;top:auto;bottom:-5%}
+.cierre::before{
+  background-image:url('assets/ramo.svg'),url('assets/ramo.svg'),url('assets/fondo-floral.jpg');
+  background-size:clamp(125px,22vw,190px) auto,clamp(125px,22vw,190px) auto,min(100%,800px) auto;
+  background-position:left -42px top -12px,right -42px bottom -12px,center;
+  background-repeat:no-repeat,no-repeat,no-repeat;
+  opacity:.2;
+}
+@media(max-width:640px){
+  .seccion:not(.cierre)::after{
+    opacity:.25;
+    background-size:clamp(105px,30vw,160px) auto,clamp(105px,30vw,160px) auto,clamp(105px,30vw,160px) auto,clamp(105px,30vw,160px) auto,clamp(105px,30vw,160px) auto,clamp(105px,30vw,160px) auto;
+    background-position:left -56px top -10px,left -56px center,left -56px bottom -10px,right -56px top -10px,right -56px center,right -56px bottom -10px;
+  }
+  .portada-ramo-izq{width:48vw;left:-16%;top:12%}
+  .portada-ramo-der{width:48vw;right:-16%;bottom:2%}
+}
