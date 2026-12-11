@@ -199,13 +199,12 @@ button:focus-visible,a:focus-visible{outline-color:#8f79ae}
 .flor-particula svg{display:block;width:100%;height:100%;overflow:visible}
 .encanto-floral.activo .flor-particula{animation:flor-desciende var(--duracion) var(--demora) linear infinite}
 @keyframes flor-desciende{0%{transform:translate3d(0,-8vh,0) rotate(0deg);opacity:0}9%{opacity:.58}48%{transform:translate3d(var(--deriva-a),49vh,0) rotate(178deg);opacity:.53}91%{opacity:.45}100%{transform:translate3d(var(--deriva-b),112vh,0) rotate(360deg);opacity:0}}
-.mariposa-voladora{position:absolute;top:var(--altura);display:block;width:var(--tamano);height:calc(var(--tamano) * .75);opacity:.82;filter:drop-shadow(0 3px 7px rgba(85,65,113,.26))}
-.mariposa-voladora.lado-izquierdo{left:var(--margen-x)}
-.mariposa-voladora.lado-derecho{right:var(--margen-x)}
+.mariposa-voladora{position:absolute;left:100vw;right:auto;top:var(--altura);display:block;width:var(--tamano);height:calc(var(--tamano) * .75);opacity:.82;filter:drop-shadow(0 3px 7px rgba(85,65,113,.26));animation-name:vuelo-izquierda;animation-duration:var(--duracion-vuelo);animation-timing-function:linear;animation-delay:var(--fase-vuelo);animation-iteration-count:infinite;will-change:transform}
 .mariposa-voladora svg{display:block;width:100%;height:100%;overflow:visible;perspective:72px;transform-style:preserve-3d}
 .mariposa-voladora .ala{transform-box:fill-box;backface-visibility:visible;animation-duration:.14s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-direction:alternate;animation-delay:var(--fase-aleteo)}
 .mariposa-voladora .ala-izq{transform-origin:100% 52%;animation-name:aleteo-izq}
 .mariposa-voladora .ala-der{transform-origin:0% 52%;animation-name:aleteo-der}
+@keyframes vuelo-izquierda{from{transform:translate3d(0,0,0)}to{transform:translate3d(calc(-100vw - 100%),0,0)}}
 @keyframes aleteo-izq{from{transform:perspective(48px) rotateY(62deg) scaleY(.44)}to{transform:perspective(48px) rotateY(0) scaleY(1)}}
 @keyframes aleteo-der{from{transform:perspective(48px) rotateY(-62deg) scaleY(.44)}to{transform:perspective(48px) rotateY(0) scaleY(1)}}
 
