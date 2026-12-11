@@ -241,3 +241,6 @@ button:focus-visible,a:focus-visible{outline-color:#8f79ae}
 @media(max-width:640px){.seccion:not(.cierre)::after{opacity:.16;background-size:clamp(112px,31vw,170px) auto,clamp(112px,31vw,170px) auto}.flor-particula{opacity:.53}.portada .ramo{opacity:.82}}
 @media(max-height:680px){.entrada h1{margin-bottom:24px}.sobre{width:min(260px,64vw)}}
 @media(prefers-reduced-motion:reduce){.musica[aria-pressed="true"] span{animation:none}}
+
+/* Las flores decorativas quedan detrás de los textos para mantenerlos legibles. */
+.portada-contenido,.seccion-interior,.cierre>*{position:relative;z-index:10}
