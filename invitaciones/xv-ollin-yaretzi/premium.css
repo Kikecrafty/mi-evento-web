@@ -124,3 +124,87 @@ body{background:#fffaf6}
 .cierre-carino{color:#98785e}
 .cierre-firma{color:#a37178}
 .cierre-adorno{color:#b89a71}
+
+
+/* Paleta lavanda y plata inspirada en la referencia de Ollin. */
+:root{--marfil:#fdfbff;--papel:#fffefe;--rosa:#f1ebf8;--rosa-medio:#d8c9e9;--rosa-profundo:#795f98;--dorado:#927bab;--dorado-claro:#d3c5e3;--tinta:#453852;--texto:#5d5667;--linea:#e3dced;--sombra:0 18px 50px rgba(69,53,91,.12)}
+body{color:var(--tinta);background:#fbf9fd}
+button:focus-visible,a:focus-visible{outline-color:#8f79ae}
+.entrada{background:radial-gradient(ellipse at 50% 38%,#fffefe 0%,#f6f1fb 58%,#e9e0f2 100%)}
+.entrada .etiqueta,.etiqueta{color:#84709d}
+.entrada h1{color:#493c5c}
+.entrada h1 em,.titulo em,.firma{color:#8e73aa}
+.entrada-subtitulo,.entrada-pie{color:#736782}
+.entrada-contenido::before{border-color:rgba(137,113,169,.44)}
+.entrada-contenido::after{border-color:rgba(159,139,183,.3)}
+.entrada-ramo,.portada .ramo,.ramo-confirmacion{opacity:.67}
+.sobre{filter:drop-shadow(0 20px 22px rgba(88,67,117,.2));animation:sobre-flota 6s ease-in-out infinite}
+.sobre-fondo{background:linear-gradient(145deg,#bda8d3,#e4d9ef 54%,#b9a2d1);border-color:#a78fc0}
+.sobre-carta{background:linear-gradient(155deg,#fffefe,#f5effa);box-shadow:0 0 0 4px #f3eafa,0 0 0 5px #cfc3de;color:#816a9c}
+.sobre-tapa{background:linear-gradient(150deg,#e9e0f2 0%,#d1c2e5 53%,#b9a5d4 100%)}
+.sobre-lado-izq{background:linear-gradient(45deg,#d7c9e7,#f4eff9)}
+.sobre-lado-der{background:linear-gradient(310deg,#baa7d2,#eee8f5)}
+.sobre-frente{background:linear-gradient(140deg,#f4eff9 0%,#ddd1eb 52%,#d4c5e4 100%)}
+.sello{background:radial-gradient(circle at 30% 20%,#f7f5fb,#b7a6ce 58%,#8b74aa);box-shadow:inset 0 0 0 3px #cbbfe0,inset 0 0 0 5px #fbfaff,0 4px 10px #56466d44;text-shadow:0 1px 2px #534169}
+.sobre-nombre{color:#77608f}
+.boton-principal,.boton-oscuro{background:linear-gradient(135deg,#715b8d,#5d496f);border-color:#8873a4;box-shadow:0 8px 22px rgba(76,57,102,.18),inset 0 0 0 3px rgba(255,255,255,.08)}
+.boton-principal:hover,.boton-oscuro:hover{background:linear-gradient(135deg,#80699d,#674f7d)}
+.boton-principal::after,.boton-oscuro::after{background:linear-gradient(90deg,transparent,rgba(255,255,255,.26),transparent)}
+.destellos{color:#a18abb}
+.petalos i{background:linear-gradient(120deg,#faf7ff,#bba6d6);box-shadow:0 0 6px #e9def6}
+.portada{background:radial-gradient(ellipse at 50% 38%,#fffefe 0%,#faf7fd 62%,#eee7f5 100%)}
+.portada-pre{color:#8d75a5}
+.nombre-portada{color:#4b3c61}
+.apellidos{color:#655573}
+.fecha-portada{color:#79658f}
+.fecha-portada span{background:linear-gradient(90deg,transparent,#9d86b8)}
+.retrato-marco{border-color:#b8a4ce;background:linear-gradient(145deg,#fffefe,#f1eafa);box-shadow:0 18px 45px rgba(76,58,102,.2),0 0 0 5px rgba(255,255,255,.75)}
+.retrato-marco::before{border-color:rgba(154,132,183,.48)}
+.retrato-brillo,.luces-portada{color:#ab93c4}
+.retrato-brillo{filter:drop-shadow(0 0 5px #f4eaff)}
+.luces-portada i{text-shadow:0 0 10px #e2d5f4}
+.mensaje{background:#fffefe}
+.adorno{color:#947eae}
+.adorno span{background:linear-gradient(90deg,transparent,#b8a7cd)}
+.comilla{color:#b6a2d0}
+.mensaje-texto{color:#554d62}
+.cuenta{background:linear-gradient(145deg,#f0e9f7,#faf7fd 50%,#ece4f3);border-color:#ddd2e9}
+.cuenta::before{border-color:#fff9}
+.reloj div{border-color:rgba(157,135,187,.52);background:rgba(255,254,255,.76);box-shadow:0 6px 18px rgba(74,56,98,.07),inset 0 0 0 4px rgba(255,255,255,.5)}
+.reloj strong{color:#695581}
+.reloj span{color:#77638e}
+.reloj b{color:#ac98c4}
+.detalles{background:linear-gradient(160deg,#fffefe,#faf7fd)}
+.tarjeta-detalles{border-color:#d4c6e2;background:linear-gradient(145deg,#fffefe,#f6f1fa);box-shadow:0 20px 45px rgba(80,62,104,.1),inset 0 0 0 6px rgba(255,255,255,.72)}
+.tarjeta-detalles::before{border-color:rgba(157,136,184,.3)}
+.detalle svg{stroke:#927bab}
+.separador-detalle{border-color:#e2d9ed}
+.galeria{background:linear-gradient(150deg,#f3edf9,#fffafe)}
+.foto{background:#fffefe;border-color:#d8cbe7;box-shadow:0 12px 28px rgba(77,58,103,.16)}
+.foto::after{border-color:rgba(153,130,181,.36)}
+.foto:hover{box-shadow:0 18px 36px rgba(77,58,103,.22)}
+.confirmacion{background:linear-gradient(140deg,#f6f1fa,#ece3f4 55%,#fffafe)}
+.confirmacion .seccion-interior{border-color:rgba(157,133,185,.42);background:rgba(255,254,255,.57)}
+.pequeno-diamante{color:#9b83b7}
+.cierre{background:linear-gradient(145deg,#f7f3fa,#fffefe);color:#493c5c}
+.cierre .mini-corona{color:#927bab}
+.cierre>p:first-of-type{color:#665a70}
+.cierre-carino{color:#85709e}
+.cierre-firma{color:#8e73aa}
+.cierre-adorno{color:#a18abb}
+.musica{border-color:#d3c7e1;background:#fffefe;color:#635276;box-shadow:0 4px 15px rgba(67,48,93,.13)}
+.encanto-floral{position:fixed;inset:0;z-index:8;overflow:hidden;pointer-events:none;opacity:0;transition:opacity 1.15s ease;contain:layout paint}
+.encanto-floral.activo{opacity:1}
+.flor-particula{position:absolute;top:-12vh;left:var(--x);display:block;width:var(--size);height:var(--size);opacity:.55;filter:drop-shadow(0 2px 3px rgba(91,68,122,.16));will-change:transform}
+.flor-particula svg{display:block;width:100%;height:100%;overflow:visible}
+.encanto-floral.activo .flor-particula{animation:flor-desciende var(--duracion) var(--demora) linear infinite}
+@keyframes flor-desciende{0%{transform:translate3d(0,-8vh,0) rotate(0deg);opacity:0}9%{opacity:.58}48%{transform:translate3d(var(--deriva-a),49vh,0) rotate(178deg);opacity:.53}91%{opacity:.45}100%{transform:translate3d(var(--deriva-b),112vh,0) rotate(360deg);opacity:0}}
+.mariposa-voladora{position:absolute;top:var(--altura);left:calc(100vw + 78px);display:block;width:var(--tamano);height:calc(var(--tamano) * .75);opacity:.48;filter:drop-shadow(0 3px 6px rgba(85,65,113,.2));will-change:transform}
+.mariposa-voladora svg{display:block;width:100%;height:100%;overflow:visible}
+.encanto-floral.activo .mariposa-voladora{animation:mariposa-izquierda var(--duracion) var(--demora) linear infinite}
+.mariposa-voladora .ala{transform-box:fill-box;transform-origin:center;animation:aleteo .72s ease-in-out infinite alternate}
+.mariposa-voladora .ala-der{animation-delay:-.12s}
+@keyframes aleteo{from{transform:scaleY(.86)}to{transform:scaleY(1)}}
+@keyframes mariposa-izquierda{0%{transform:translate3d(0,0,0) rotate(3deg)}22%{transform:translate3d(-27vw,var(--vaiven-arriba),0) rotate(-7deg)}50%{transform:translate3d(-64vw,var(--vaiven-abajo),0) rotate(4deg)}78%{transform:translate3d(-99vw,var(--vaiven-arriba),0) rotate(-5deg)}100%{transform:translate3d(-135vw,0,0) rotate(2deg)}}
+@media(max-width:640px){.flor-particula{opacity:.46}.mariposa-voladora{opacity:.42}.portada{background:radial-gradient(ellipse at 50% 38%,#fffefe 0%,#faf7fd 62%,#eee7f5 100%)}}
+@media(prefers-reduced-motion:reduce){.encanto-floral{display:none!important}}

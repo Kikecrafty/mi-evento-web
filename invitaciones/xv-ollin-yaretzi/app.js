@@ -55,6 +55,7 @@
         document.body.classList.add('invitacion-abierta');
         window.scrollTo(0, 0);
         main.focus({ preventScroll: true });
+        activarEncantoFloral();
       }, delay);
     });
   }
@@ -125,4 +126,47 @@
     }), { threshold: 0.08, rootMargin: '0px 0px -20px 0px' });
     document.querySelectorAll('.revelar').forEach((node) => observer.observe(node));
   }
+
+  function activarEncantoFloral() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || document.querySelector('.encanto-floral')) return;
+    const layer = document.createElement('div');
+    layer.className = 'encanto-floral';
+    layer.setAttribute('aria-hidden', 'true');
+
+    const flor = '<svg viewBox="0 0 32 32" focusable="false"><g fill="#bba8d4" fill-opacity=".78" stroke="#8d77a8" stroke-opacity=".72" stroke-width=".65"><ellipse cx="16" cy="7" rx="3.2" ry="6"/><ellipse cx="16" cy="7" rx="3.2" ry="6" transform="rotate(60 16 16)"/><ellipse cx="16" cy="7" rx="3.2" ry="6" transform="rotate(120 16 16)"/><ellipse cx="16" cy="7" rx="3.2" ry="6" transform="rotate(180 16 16)"/><ellipse cx="16" cy="7" rx="3.2" ry="6" transform="rotate(240 16 16)"/><ellipse cx="16" cy="7" rx="3.2" ry="6" transform="rotate(300 16 16)"/></g><circle cx="16" cy="16" r="2.5" fill="#f7f1df" stroke="#a18bbd" stroke-width=".8"/></svg>';
+    const mariposa = '<svg viewBox="0 0 64 48" focusable="false"><g class="ala ala-izq"><path d="M30 22C24 8 11 3 7 8 1 16 11 22 24 24 14 24 9 29 13 35c5 6 14-1 18-11Z" fill="#c8b8dd" fill-opacity=".58" stroke="#856c9f" stroke-opacity=".78" stroke-width="1"/><path d="M28 21C23 14 16 10 9 10M26 23 13 18M26 25 14 28M27 27 18 34" fill="none" stroke="#fdfbff" stroke-opacity=".8" stroke-width=".7"/></g><g class="ala ala-der"><path d="M34 22C40 8 53 3 57 8c6 8-4 14-17 16 10 0 15 5 11 11-5 6-14-1-18-11Z" fill="#c8b8dd" fill-opacity=".58" stroke="#856c9f" stroke-opacity=".78" stroke-width="1"/><path d="M36 21c5-7 12-11 19-11M38 23l13-5M38 25l12 3M37 27l9 7" fill="none" stroke="#fdfbff" stroke-opacity=".8" stroke-width=".7"/></g><ellipse cx="32" cy="25" rx="1.45" ry="7.5" fill="#765e90"/><path d="M31 18c-1-3-3-5-5-5M33 18c1-3 3-5 5-5" fill="none" stroke="#765e90" stroke-width=".8" stroke-linecap="round"/></svg>';
+
+    const mobile = window.matchMedia('(max-width: 640px)').matches;
+    const particleCount = mobile ? 9 : 15;
+    for (let i = 0; i < particleCount; i += 1) {
+      const particle = document.createElement('span');
+      particle.className = 'flor-particula';
+      particle.style.setProperty('--x', (Math.random() * 100) + 'vw');
+      particle.style.setProperty('--size', (12 + Math.random() * 9) + 'px');
+      particle.style.setProperty('--deriva-a', (Math.random() * 110 - 55) + 'px');
+      particle.style.setProperty('--deriva-b', (Math.random() * 150 - 75) + 'px');
+      particle.style.setProperty('--duracion', (17 + Math.random() * 15) + 's');
+      particle.style.setProperty('--demora', (-Math.random() * 24) + 's');
+      particle.innerHTML = flor;
+      layer.appendChild(particle);
+    }
+
+    const butterflyCount = mobile ? 2 : 3;
+    for (let i = 0; i < butterflyCount; i += 1) {
+      const butterfly = document.createElement('span');
+      butterfly.className = 'mariposa-voladora';
+      butterfly.style.setProperty('--altura', (12 + Math.random() * 76) + 'vh');
+      butterfly.style.setProperty('--tamano', (mobile ? 34 + Math.random() * 14 : 48 + Math.random() * 22) + 'px');
+      butterfly.style.setProperty('--duracion', (21 + Math.random() * 11) + 's');
+      butterfly.style.setProperty('--demora', (-i * 8 - Math.random() * 11) + 's');
+      butterfly.style.setProperty('--vaiven-arriba', (-7 - Math.random() * 12) + 'px');
+      butterfly.style.setProperty('--vaiven-abajo', (7 + Math.random() * 12) + 'px');
+      butterfly.innerHTML = mariposa;
+      layer.appendChild(butterfly);
+    }
+
+    document.body.appendChild(layer);
+    window.requestAnimationFrame(() => layer.classList.add('activo'));
+  }
+
 })();
