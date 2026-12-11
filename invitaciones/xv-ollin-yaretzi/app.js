@@ -200,15 +200,33 @@
     }
 
     const butterflyCount = mobile ? 2 : 3;
+    function prepararTrayectoria(butterfly) {
+      const entre = (min, max) => min + Math.random() * (max - min);
+      butterfly.style.setProperty('--altura', entre(8, 86) + 'vh');
+      butterfly.style.setProperty('--entrada-x', entre(28, 84) + 'px');
+      butterfly.style.setProperty('--salida-x', entre(165, 245) + 'px');
+      butterfly.style.setProperty('--deriva-1', entre(-38, 38) + 'px');
+      butterfly.style.setProperty('--deriva-2', entre(-54, 54) + 'px');
+      butterfly.style.setProperty('--deriva-3', entre(-44, 44) + 'px');
+      butterfly.style.setProperty('--deriva-final', entre(-26, 26) + 'px');
+      butterfly.style.setProperty('--giro-1', entre(-8, 8) + 'deg');
+      butterfly.style.setProperty('--giro-2', entre(-6, 6) + 'deg');
+      butterfly.style.setProperty('--giro-3', entre(-7, 7) + 'deg');
+      butterfly.style.setProperty('--giro-final', entre(-4, 4) + 'deg');
+    }
+
     for (let i = 0; i < butterflyCount; i += 1) {
       const butterfly = document.createElement('span');
       const flightDuration = mobile ? 1.15 + Math.random() * 0.45 : 1.85 + Math.random() * 0.45;
       butterfly.className = 'mariposa-voladora';
-      butterfly.style.setProperty('--altura', (12 + Math.random() * 76) + 'vh');
       butterfly.style.setProperty('--tamano', (mobile ? 34 + Math.random() * 14 : 48 + Math.random() * 22) + 'px');
       butterfly.style.setProperty('--duracion-vuelo', flightDuration.toFixed(2) + 's');
       butterfly.style.setProperty('--fase-vuelo', (-Math.random() * flightDuration).toFixed(2) + 's');
       butterfly.style.setProperty('--fase-aleteo', (-Math.random() * 0.14).toFixed(2) + 's');
+      prepararTrayectoria(butterfly);
+      butterfly.addEventListener('animationiteration', (event) => {
+        if (event.target === butterfly && event.animationName === 'vuelo-izquierda') prepararTrayectoria(butterfly);
+      });
       butterfly.innerHTML = mariposa;
       layer.appendChild(butterfly);
     }
