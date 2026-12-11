@@ -1,0 +1,26 @@
+INVITACIÓN DIGITAL: MIS XV AÑOS DE OLLIN YARETZI
+
+CÓMO EDITAR LOS DATOS
+1. Abre el archivo datos.js con un editor de texto o de código.
+2. Cambia los nombres, el mensaje, la fecha, la hora, el lugar y los enlaces. Conserva las comillas y las comas.
+3. Si cambias la fecha u hora, cambia también fechaISO. El valor actual, 2027-01-16T16:00:00-06:00, corresponde a las 4:00 p. m. de Naucalpan. Para otro evento verifica su zona horaria.
+4. Guarda los cambios y vuelve a cargar la página. La confirmación abre WhatsApp, pero no envía el mensaje automáticamente.
+
+FOTOGRAFÍAS Y COLORES
+Las fotos están en assets. Puedes sustituir los archivos foto-01.jpg, foto-02.jpg y foto-03.jpg por otros con los mismos nombres, o editar la lista de fotos en datos.js. Se muestran sin deformarse.
+Para cambiar colores, abre estilos.css y modifica las variables bajo :root, al principio del archivo.
+
+INFORMACIÓN OPCIONAL
+En datos.js puedes agregar música con una ruta de archivo y añadir detalles a la lista detallesAdicionales. Si dejas esos campos vacíos, sus controles no aparecen. La música solo se reproduce cuando la persona la activa.
+
+PUBLICAR EN CLOUDFLARE PAGES
+Carga el contenido completo de esta carpeta como sitio estático, incluyendo index.html, datos.js, app.js, estilos.css y la carpeta assets. Conserva la estructura de carpetas. Tras editar, vuelve a subir o desplegar los archivos.
+
+La página funciona como sitio estático; no necesita base de datos ni instalaciones. Las fuentes Cormorant Garamond y Jost incluyen sus licencias en la carpeta assets.
+
+DISEÑO PREMIUM Y PREVISUALIZACIÓN AL COMPARTIR
+Los acabados y las animaciones adicionales están en premium.css. Los fondos originales están al final de ese archivo, bajo el comentario «Fondos originales de la invitación»; las flores decorativas están en assets/ramo.svg. El archivo assets/fondo-floral.jpg se conserva como recurso opcional.
+La imagen assets/compartir.jpg contiene el nombre y la fecha para la vista previa al compartir el enlace. Si cambias esos datos o fotografías, actualiza también esa imagen con el editor que prefieras. En index.html, la etiqueta og:image contiene la dirección pública de esa imagen; si publicas en otro dominio, cambia esa dirección por la de tu sitio. Algunas aplicaciones guardan la vista previa anterior durante un tiempo.
+
+UBICACIÓN EN MI EVENTO WEB
+Esta invitación está en la carpeta evento/xv-ollin-yaretzi. Edita datos.js, los estilos o las fotos y sube los cambios al repositorio de Mi Evento Web. La versión del sitio se despliega mediante Cloudflare Pages.
