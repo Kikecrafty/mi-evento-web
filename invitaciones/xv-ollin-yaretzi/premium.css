@@ -199,14 +199,15 @@ button:focus-visible,a:focus-visible{outline-color:#8f79ae}
 .flor-particula svg{display:block;width:100%;height:100%;overflow:visible}
 .encanto-floral.activo .flor-particula{animation:flor-desciende var(--duracion) var(--demora) linear infinite}
 @keyframes flor-desciende{0%{transform:translate3d(0,-8vh,0) rotate(0deg);opacity:0}9%{opacity:.58}48%{transform:translate3d(var(--deriva-a),49vh,0) rotate(178deg);opacity:.53}91%{opacity:.45}100%{transform:translate3d(var(--deriva-b),112vh,0) rotate(360deg);opacity:0}}
-.mariposa-voladora{position:absolute;top:var(--altura);display:block;width:var(--tamano);height:calc(var(--tamano) * .75);opacity:.48;filter:drop-shadow(0 3px 6px rgba(85,65,113,.2))}
+.mariposa-voladora{position:absolute;top:var(--altura);display:block;width:var(--tamano);height:calc(var(--tamano) * .75);opacity:.82;filter:drop-shadow(0 3px 7px rgba(85,65,113,.26))}
 .mariposa-voladora.lado-izquierdo{left:var(--margen-x)}
 .mariposa-voladora.lado-derecho{right:var(--margen-x)}
-.mariposa-voladora svg{display:block;width:100%;height:100%;overflow:visible}
+.mariposa-voladora svg{display:block;width:100%;height:100%;overflow:visible;perspective:72px;transform-style:preserve-3d}
+.mariposa-voladora .ala{transform-box:fill-box;backface-visibility:visible;animation-duration:.14s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-direction:alternate;animation-delay:var(--fase-aleteo)}
+.mariposa-voladora .ala-izq{transform-origin:100% 52%;animation-name:aleteo-izq}
+.mariposa-voladora .ala-der{transform-origin:0% 52%;animation-name:aleteo-der}
+@keyframes aleteo-izq{from{transform:perspective(48px) rotateY(62deg) scaleY(.44)}to{transform:perspective(48px) rotateY(0) scaleY(1)}}
+@keyframes aleteo-der{from{transform:perspective(48px) rotateY(-62deg) scaleY(.44)}to{transform:perspective(48px) rotateY(0) scaleY(1)}}
 
-.mariposa-voladora .ala{transform-box:fill-box;transform-origin:center;animation:aleteo .24s ease-in-out infinite alternate;animation-delay:var(--fase-aleteo)}
-.mariposa-voladora .ala-der{animation-delay:calc(var(--fase-aleteo) - .12s)}
-@keyframes aleteo{from{transform:scaleY(.86)}to{transform:scaleY(1)}}
-
-@media(max-width:640px){.flor-particula{opacity:.46}.mariposa-voladora{opacity:.42}.portada{background:radial-gradient(ellipse at 50% 38%,#fffefe 0%,#faf7fd 62%,#eee7f5 100%)}}
+@media(max-width:640px){.flor-particula{opacity:.46}.mariposa-voladora{opacity:.72}.portada{background:radial-gradient(ellipse at 50% 38%,#fffefe 0%,#faf7fd 62%,#eee7f5 100%)}}
 @media(prefers-reduced-motion:reduce){.encanto-floral{display:none!important}}
