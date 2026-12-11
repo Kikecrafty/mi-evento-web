@@ -23,4 +23,4 @@ Los acabados y las animaciones adicionales están en premium.css. Los fondos ori
 La imagen assets/compartir.jpg contiene el nombre y la fecha para la vista previa al compartir el enlace. Si cambias esos datos o fotografías, actualiza también esa imagen con el editor que prefieras. En index.html, la etiqueta og:image contiene la dirección pública de esa imagen; si publicas en otro dominio, cambia esa dirección por la de tu sitio. Algunas aplicaciones guardan la vista previa anterior durante un tiempo.
 
 UBICACIÓN EN MI EVENTO WEB
-Esta invitación está en la carpeta evento/xv-ollin-yaretzi. Edita datos.js, los estilos o las fotos y sube los cambios al repositorio de Mi Evento Web. La versión del sitio se despliega mediante Cloudflare Pages.
+Esta invitación está en la carpeta invitaciones/xv-ollin-yaretzi. Edita datos.js, los estilos o las fotos y sube los cambios al repositorio de Mi Evento Web. La versión del sitio se despliega mediante Cloudflare Pages.
