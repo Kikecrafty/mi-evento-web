@@ -204,7 +204,7 @@ button:focus-visible,a:focus-visible{outline-color:#8f79ae}
 .mariposa-voladora.lado-derecho{right:var(--margen-x)}
 .mariposa-voladora svg{display:block;width:100%;height:100%;overflow:visible}
 
-.mariposa-voladora .ala{transform-box:fill-box;transform-origin:center;animation:aleteo .24s ease-in-out infinite alternate};animation-delay:var(--fase-aleteo)
+.mariposa-voladora .ala{transform-box:fill-box;transform-origin:center;animation:aleteo .24s ease-in-out infinite alternate;animation-delay:var(--fase-aleteo)}
 .mariposa-voladora .ala-der{animation-delay:calc(var(--fase-aleteo) - .12s)}
 @keyframes aleteo{from{transform:scaleY(.86)}to{transform:scaleY(1)}}
 
