@@ -271,3 +271,19 @@ button:focus-visible,a:focus-visible{outline-color:#8f79ae}
   .portada-ramo-izq{width:48vw;left:-16%;top:12%}
   .portada-ramo-der{width:48vw;right:-16%;bottom:2%}
 }
+
+/* Motivos botánicos distintos: peonías en la portada, campanillas en las secciones y una guirnalda en la carta. */
+.entrada-ramo,.portada .ramo,.ramo-confirmacion{filter:none;opacity:.88}
+.entrada-ramo-izq{transform:rotate(-8deg)}
+.entrada-ramo-der{transform:scaleX(-1) rotate(8deg)}
+.portada-ramo-izq{transform:rotate(-8deg)}
+.portada-ramo-der{transform:scaleX(-1) rotate(8deg)}
+.sobre-ramito{display:none}
+.sobre-guirnalda{position:absolute;z-index:0;left:4%;top:4%;width:92%;height:auto;opacity:.9;pointer-events:none}
+.sobre-carta span,.sobre-carta strong,.sobre-carta i{position:relative;z-index:1}
+.seccion:not(.cierre)::after{opacity:.32;background-image:url('assets/ornamento-interior.svg'),url('assets/ornamento-interior-espejo.svg');background-size:clamp(135px,21vw,245px) auto,clamp(135px,21vw,245px) auto;background-position:left -36px center,right -36px center;background-repeat:no-repeat;filter:none}
+.cierre::before{background-image:url('assets/ornamento-interior.svg'),url('assets/ornamento-interior-espejo.svg'),url('assets/fondo-floral.jpg');background-size:clamp(120px,20vw,200px) auto,clamp(120px,20vw,200px) auto,min(100%,800px) auto;background-position:left -32px center,right -32px center,center;background-repeat:no-repeat,no-repeat,no-repeat;opacity:.2;filter:none}
+@media(max-width:640px){
+ .seccion:not(.cierre)::after{opacity:.29;background-size:clamp(115px,35vw,170px) auto,clamp(115px,35vw,170px) auto;background-position:left -44px center,right -44px center}
+ .sobre-guirnalda{top:1%;width:96%;left:2%}
+}

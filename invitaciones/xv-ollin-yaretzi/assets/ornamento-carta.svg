@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="190" viewBox="0 0 640 190" fill="none">
+<defs>
+ <linearGradient id="cPetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffefa"/><stop offset=".56" stop-color="#ddd2ed"/><stop offset="1" stop-color="#b6a1d3"/></linearGradient>
+ <linearGradient id="cLeaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1f2ee"/><stop offset="1" stop-color="#abbab2"/></linearGradient>
+ <g id="cLeaf"><path d="M0 0C13-22 34-29 49-22 39-5 18 5 0 0Z" fill="url(#cLeaf)" stroke="#9baaa2" stroke-width=".8"/><path d="m2-1 42-19" stroke="#fff" stroke-width=".8"/></g>
+ <g id="cBlossom">
+  <g fill="url(#cPetal)" stroke="#9a83b8" stroke-width="1"><ellipse cx="0" cy="-10" rx="5.8" ry="12"/><ellipse cx="0" cy="-10" rx="5.8" ry="12" transform="rotate(72)"/><ellipse cx="0" cy="-10" rx="5.8" ry="12" transform="rotate(144)"/><ellipse cx="0" cy="-10" rx="5.8" ry="12" transform="rotate(216)"/><ellipse cx="0" cy="-10" rx="5.8" ry="12" transform="rotate(288)"/></g>
+  <circle r="3.8" fill="#d5b77b"/><circle r="1.4" fill="#fff7e2"/>
+ </g>
+ <g id="cBud"><path d="M0 0C-10-9-8-22 0-29 9-22 10-9 0 0Z" fill="url(#cPetal)" stroke="#9a83b8" stroke-width=".8"/><path d="M0-1V-24" stroke="#fff" stroke-width=".8"/></g>
+</defs>
+<g stroke="#a598b6" stroke-width="1.2" stroke-linecap="round" fill="none">
+ <path d="M18 151C82 119 88 68 149 51 185 41 204 58 232 72"/>
+ <path d="M622 151C558 119 552 68 491 51 455 41 436 58 408 72"/>
+ <path d="M130 52C108 33 89 29 69 32M507 52C530 33 550 29 570 32"/>
+</g>
+<g>
+ <use href="#cLeaf" transform="translate(38 137) rotate(202)"/><use href="#cLeaf" transform="translate(74 112) rotate(-20)"/>
+ <use href="#cLeaf" transform="translate(109 83) rotate(198)"/><use href="#cLeaf" transform="translate(158 57) rotate(-16)"/>
+ <use href="#cLeaf" transform="translate(602 137) rotate(202)"/><use href="#cLeaf" transform="translate(566 112) rotate(-20)"/>
+ <use href="#cLeaf" transform="translate(531 83) rotate(198)"/><use href="#cLeaf" transform="translate(482 57) rotate(-16)"/>
+ <use href="#cBlossom" transform="translate(82 70) scale(.86)"/><use href="#cBlossom" transform="translate(153 48) scale(1.08)"/>
+ <use href="#cBlossom" transform="translate(558 70) scale(.86)"/><use href="#cBlossom" transform="translate(487 48) scale(1.08)"/>
+ <use href="#cBud" transform="translate(35 151) rotate(-28)"/><use href="#cBud" transform="translate(198 72) rotate(45)"/>
+ <use href="#cBud" transform="translate(605 151) rotate(28)"/><use href="#cBud" transform="translate(442 72) rotate(-45)"/>
+ <circle cx="320" cy="41" r="3" fill="#b4a0cf"/><path d="M320 34v14M313 41h14" stroke="#c4b292" stroke-width="1.3"/>
+</g></svg>

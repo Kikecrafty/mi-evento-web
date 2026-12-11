@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="1200" viewBox="0 0 520 1200" fill="none"><defs>
+ <linearGradient id="iPetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaff"/><stop offset=".55" stop-color="#cdb9e4"/><stop offset="1" stop-color="#9e86bf"/></linearGradient>
+ <linearGradient id="iLeaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eef0ec"/><stop offset=".6" stop-color="#c1cbc6"/><stop offset="1" stop-color="#94a39d"/></linearGradient>
+ <g id="iLeaf"><path d="M0 0C18-37 52-48 76-37 61-9 31 8 0 0Z" fill="url(#iLeaf)" fill-opacity=".82" stroke="#85958f" stroke-opacity=".7" stroke-width="1.2"/><path d="M2-1C26-12 48-27 69-35" stroke="#fff" stroke-opacity=".78" stroke-width="1"/></g>
+ <g id="bell"><path d="M0 0C-14-9-20-29-8-45-4-50 4-50 8-45 20-29 14-9 0 0Z" fill="url(#iPetal)" stroke="#9179ad" stroke-width="1.2"/><path d="M0-1V-36M-7-8l-8-7m22 7 8-7" stroke="#fff" stroke-opacity=".8" stroke-width="1.2" stroke-linecap="round"/><path d="M-7-1Q0 5 7-1" stroke="#a08a68" stroke-width="1.2"/></g>
+ <g id="iris"><path d="M0 0C-20-16-27-45-10-55-2-60 5-44 4-23 8-47 24-56 31-48 38-36 20-13 0 0Z" fill="url(#iPetal)" stroke="#8f78aa" stroke-width="1.2"/><path d="M0-2C-5-20-6-37-3-51M3-7 22-42M-4-12-21-39" stroke="#fff" stroke-opacity=".72" stroke-width="1.2"/></g>
+</defs><g fill="none" stroke="#9180a7" stroke-width="2.1" stroke-linecap="round" stroke-opacity=".8">
+ <path d="M387 0C245 135 405 265 252 408S110 653 294 804 264 1040 56 1200"/>
+ <path d="M321 145C243 155 174 123 121 70M281 360C358 324 423 323 481 354M194 547C123 511 68 464 24 412M270 761C348 710 424 720 492 770M194 961C119 921 78 881 28 838"/>
+</g>
+<g opacity=".96">
+ <use href="#iLeaf" transform="translate(343 190) rotate(193) scale(.8)"/><use href="#iLeaf" transform="translate(295 290) rotate(-8) scale(.72)"/>
+ <use href="#iLeaf" transform="translate(245 435) rotate(204) scale(.85)"/><use href="#iLeaf" transform="translate(190 544) rotate(-16) scale(.72)"/>
+ <use href="#iLeaf" transform="translate(265 735) rotate(196) scale(.82)"/><use href="#iLeaf" transform="translate(285 840) rotate(-8) scale(.74)"/>
+ <use href="#iLeaf" transform="translate(164 988) rotate(190) scale(.84)"/><use href="#iLeaf" transform="translate(99 1096) rotate(-20) scale(.72)"/>
+ <use href="#iris" transform="translate(408 105) scale(.88) rotate(8)"/>
+ <use href="#iris" transform="translate(137 454) scale(.78) rotate(-18)"/>
+ <use href="#iris" transform="translate(357 737) scale(.72) rotate(12)"/>
+ <use href="#iris" transform="translate(92 1012) scale(.86) rotate(-12)"/>
+ <g transform="translate(273 250)"><use href="#bell" transform="translate(-22 0) rotate(-18)"/><use href="#bell" transform="translate(10 4) rotate(10)"/><use href="#bell" transform="translate(39 18) rotate(22)"/><use href="#bell" transform="translate(61 40) rotate(34)"/></g>
+ <g transform="translate(222 636)"><use href="#bell" transform="translate(-46 2) rotate(-25)"/><use href="#bell" transform="translate(-16 8) rotate(-8)"/><use href="#bell" transform="translate(15 13) rotate(8)"/><use href="#bell" transform="translate(43 27) rotate(24)"/></g>
+ <g transform="translate(314 940)"><use href="#bell" transform="translate(-22 0) rotate(-18)"/><use href="#bell" transform="translate(8 4) rotate(8)"/><use href="#bell" transform="translate(36 20) rotate(22)"/></g>
+</g>
+<g fill="#f4ebfa" stroke="#9b84b6" stroke-width="1">
+ <circle cx="420" cy="190" r="6"/><circle cx="168" cy="340" r="4"/><circle cx="320" cy="520" r="5"/><circle cx="135" cy="800" r="4"/><circle cx="407" cy="1076" r="5"/>
+</g></svg>

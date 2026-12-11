@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="1200" viewBox="0 0 520 1200" fill="none">
+<defs>
+ <linearGradient id="pPetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaff"/><stop offset=".46" stop-color="#ddcfee"/><stop offset="1" stop-color="#aa93c8"/></linearGradient>
+ <linearGradient id="pInner" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9f4ff"/><stop offset="1" stop-color="#c2addb"/></linearGradient>
+ <linearGradient id="pLeaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3e6e1"/><stop offset=".55" stop-color="#b9c2be"/><stop offset="1" stop-color="#8b9b99"/></linearGradient>
+ <g id="leaf"><path d="M0 0C21-45 67-60 96-45 82-11 43 10 0 0Z" fill="url(#pLeaf)" fill-opacity=".8" stroke="#879894" stroke-opacity=".65" stroke-width="1.4"/><path d="M3-2C34-17 61-33 88-43" stroke="#f8f8f6" stroke-opacity=".8" stroke-width="1.2"/></g>
+ <g id="peony">
+  <g fill="url(#pPetal)" stroke="#9d84ba" stroke-opacity=".62" stroke-width="1.2">
+   <ellipse cx="0" cy="-33" rx="19" ry="39"/><ellipse cx="0" cy="-33" rx="19" ry="39" transform="rotate(45)"/><ellipse cx="0" cy="-33" rx="19" ry="39" transform="rotate(90)"/><ellipse cx="0" cy="-33" rx="19" ry="39" transform="rotate(135)"/><ellipse cx="0" cy="-33" rx="19" ry="39" transform="rotate(180)"/><ellipse cx="0" cy="-33" rx="19" ry="39" transform="rotate(225)"/><ellipse cx="0" cy="-33" rx="19" ry="39" transform="rotate(270)"/><ellipse cx="0" cy="-33" rx="19" ry="39" transform="rotate(315)"/>
+  </g>
+  <g fill="url(#pInner)" stroke="#9d84ba" stroke-opacity=".55" stroke-width="1">
+   <ellipse cx="0" cy="-20" rx="12" ry="25"/><ellipse cx="0" cy="-20" rx="12" ry="25" transform="rotate(60)"/><ellipse cx="0" cy="-20" rx="12" ry="25" transform="rotate(120)"/><ellipse cx="0" cy="-20" rx="12" ry="25" transform="rotate(180)"/><ellipse cx="0" cy="-20" rx="12" ry="25" transform="rotate(240)"/><ellipse cx="0" cy="-20" rx="12" ry="25" transform="rotate(300)"/>
+  </g>
+  <circle r="10" fill="#f7e9c9" stroke="#aa8c5e" stroke-width="1.2"/><circle r="3.2" fill="#b09260"/>
+ </g>
+ <g id="rose">
+  <g fill="#d5c4e8" stroke="#9279ac" stroke-opacity=".7" stroke-width="1">
+   <ellipse cx="0" cy="-22" rx="11" ry="23"/><ellipse cx="0" cy="-22" rx="11" ry="23" transform="rotate(60)"/><ellipse cx="0" cy="-22" rx="11" ry="23" transform="rotate(120)"/><ellipse cx="0" cy="-22" rx="11" ry="23" transform="rotate(180)"/><ellipse cx="0" cy="-22" rx="11" ry="23" transform="rotate(240)"/><ellipse cx="0" cy="-22" rx="11" ry="23" transform="rotate(300)"/>
+  </g>
+  <path d="M-9 2C-11-10-3-18 5-17 15-16 15-3 5 1 1 3-3 1-2-3-1-6 5-7 7-4" stroke="#806a9a" stroke-width="2" stroke-linecap="round"/><circle r="4" fill="#f4e4c4"/>
+ </g>
+</defs>
+<g stroke="#9c8ab1" stroke-width="2.2" stroke-linecap="round" stroke-opacity=".75">
+ <path d="M480 0C350 135 435 256 308 372S132 566 260 700 284 920 65 1200"/>
+ <path d="M385 135C287 162 214 139 145 85M333 342C395 300 442 292 498 310M211 540C132 505 80 463 40 414M270 715C365 681 433 698 505 751M178 875C111 852 61 827 15 783"/>
+</g>
+<g opacity=".95">
+ <use href="#leaf" transform="translate(360 180) rotate(199) scale(.72)"/><use href="#leaf" transform="translate(294 276) rotate(-4) scale(.72)"/>
+ <use href="#leaf" transform="translate(260 398) rotate(185) scale(.76)"/><use href="#leaf" transform="translate(191 505) rotate(-18) scale(.64)"/>
+ <use href="#leaf" transform="translate(236 685) rotate(207) scale(.78)"/><use href="#leaf" transform="translate(298 818) rotate(-12) scale(.72)"/>
+ <use href="#leaf" transform="translate(170 950) rotate(190) scale(.8)"/><use href="#leaf" transform="translate(90 1082) rotate(-20) scale(.68)"/>
+ <use href="#peony" transform="translate(420 113) scale(.95) rotate(12)"/>
+ <use href="#rose" transform="translate(190 324) scale(1.05)"/>
+ <use href="#peony" transform="translate(372 595) scale(.74) rotate(-8)"/>
+ <use href="#rose" transform="translate(134 820) scale(.92) rotate(18)"/>
+ <use href="#peony" transform="translate(88 1098) scale(.62) rotate(-15)"/>
+ <use href="#rose" transform="translate(452 400) scale(.62)"/>
+</g>
+<g fill="#f6effb" stroke="#a08aba" stroke-width="1.1">
+ <path d="M329 177c9-14 23-11 25 1 12-6 22 4 16 15 9 10 1 23-12 20-6 12-21 10-23-2-13 5-22-7-15-17-8-10-3-20 9-17Z"/>
+ <circle cx="344" cy="195" r="4.2" fill="#c1a66c" stroke="none"/>
+ <path d="M256 963c7-11 18-8 19 1 9-4 16 4 11 12 7 8 0 17-10 15-4 10-15 8-17-2-10 4-17-5-11-13-6-8-2-15 8-13Z"/>
+ <circle cx="267" cy="975" r="3" fill="#c1a66c" stroke="none"/>
+</g>
+</svg>
