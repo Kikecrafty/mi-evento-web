@@ -202,7 +202,7 @@ button:focus-visible,a:focus-visible{outline-color:#8f79ae}
 .mariposa-voladora{position:absolute;top:var(--altura);left:calc(100vw + 78px);display:block;width:var(--tamano);height:calc(var(--tamano) * .75);opacity:.48;filter:drop-shadow(0 3px 6px rgba(85,65,113,.2));will-change:transform}
 .mariposa-voladora svg{display:block;width:100%;height:100%;overflow:visible}
 .encanto-floral.activo .mariposa-voladora{animation:mariposa-izquierda var(--duracion) var(--demora) linear infinite}
-.mariposa-voladora .ala{transform-box:fill-box;transform-origin:center;animation:aleteo .42s ease-in-out infinite alternate}
+.mariposa-voladora .ala{transform-box:fill-box;transform-origin:center;animation:aleteo .32s ease-in-out infinite alternate}
 .mariposa-voladora .ala-der{animation-delay:-.12s}
 @keyframes aleteo{from{transform:scaleY(.86)}to{transform:scaleY(1)}}
 @keyframes mariposa-izquierda{0%{transform:translate3d(0,0,0) rotate(3deg)}22%{transform:translate3d(-27vw,var(--vaiven-arriba),0) rotate(-7deg)}50%{transform:translate3d(-64vw,var(--vaiven-abajo),0) rotate(4deg)}78%{transform:translate3d(-99vw,var(--vaiven-arriba),0) rotate(-5deg)}100%{transform:translate3d(-135vw,0,0) rotate(2deg)}}
