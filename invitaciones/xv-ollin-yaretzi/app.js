@@ -204,7 +204,7 @@
       const entre = (min, max) => min + Math.random() * (max - min);
       butterfly.style.setProperty('--altura', entre(8, 86) + 'vh');
       butterfly.style.setProperty('--entrada-x', entre(28, 84) + 'px');
-      butterfly.style.setProperty('--salida-x', entre(165, 245) + 'px');
+      butterfly.style.setProperty('--margen-salida', entre(24, 52) + 'px');
       butterfly.style.setProperty('--deriva-1', entre(-38, 38) + 'px');
       butterfly.style.setProperty('--deriva-2', entre(-54, 54) + 'px');
       butterfly.style.setProperty('--deriva-3', entre(-44, 44) + 'px');
