@@ -50,7 +50,9 @@
       const delay = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 50 : 1450;
       window.setTimeout(() => {
         gate.hidden = true;
+        main.hidden = false;
         main.inert = false;
+        main.removeAttribute('aria-hidden');
         document.body.classList.remove('bloqueado');
         document.body.classList.add('invitacion-abierta');
         window.scrollTo(0, 0);
